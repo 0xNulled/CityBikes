@@ -1,0 +1,6 @@
+@citybikes_HostAddress = http://localhost:5113
+
+GET {{citybikes_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
